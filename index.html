@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Racing 3D</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+<div id="game-container">
+
+    <div id="main-menu" class="overlay">
+        <div class="menu-card">
+            <h1>F1 RACING 3D</h1>
+            <p>FORMULA RACING EXPERIENCE</p>
+
+            <button id="start-button">START RACE</button>
+
+            <div class="instructions">
+                <h3>KONTROL</h3>
+                <p>W / Arrow Up = Gas</p>
+                <p>S / Arrow Down = Rem</p>
+                <p>A / Arrow Left = Belok Kiri</p>
+                <p>D / Arrow Right = Belok Kanan</p>
+                <p>SPACE = Pause</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="hud" class="hidden">
+
+        <div class="hud-top">
+
+            <div class="hud-item">
+                <span>POSISI</span>
+                <strong id="position">1 / 1</strong>
+            </div>
+
+            <div class="hud-item">
+                <span>LAP</span>
+                <strong id="current-lap">1 / 3</strong>
+            </div>
+
+            <div class="hud-item">
+                <span>WAKTU</span>
+                <strong id="race-time">00:00.000</strong>
+            </div>
+
+        </div>
+
+        <div class="hud-bottom">
+
+            <div class="speed">
+                <strong id="speed">0</strong>
+                <span>KM/H</span>
+            </div>
+
+            <div class="gear">
+                <span>GEAR</span>
+                <strong id="gear">N</strong>
+            </div>
+
+            <div class="rpm">
+                <span>RPM</span>
+                <div class="rpm-bg">
+                    <div id="rpm-bar"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="pause-menu" class="overlay hidden">
+        <div class="menu-card">
+            <h2>PAUSED</h2>
+            <button id="resume-button">RESUME</button>
+            <button id="restart-button">RESTART</button>
+            <button id="main-menu-button">MAIN MENU</button>
+        </div>
+    </div>
+
+    <div id="error-message" class="hidden"></div>
+
+</div>
+
+<script type="module" src="./js/main.js"></script>
+
+</body>
+</html>
